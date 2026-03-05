@@ -1,0 +1,5 @@
+{
+  "inference_type": "text2world",
+  "name": "laundry_seed_humanoid_batch2_03",
+  "prompt": "High-detail first-person over-shoulder ego perspective from a humanoid service robot in a clean gray-and-white laundry room under neutral indoor lighting. Enforce humanoid-only scene composition; exclude non-humanoid manipulators, floating grippers, and additional robots. The robot executes the full laundry sequence continuously: pick one shirt from basket, load into washer drum, close washer door, press start control, then hold position to verify operation. Keep smooth kinematics, realistic timing, coherent hand trajectories, and no camera cuts."
+}

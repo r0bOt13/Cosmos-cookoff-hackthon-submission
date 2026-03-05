@@ -1,0 +1,12 @@
+{
+  "total": 55,
+  "usable_e2e": 41,
+  "keep_but_not_e2e": 13,
+  "reject": 1,
+  "min_quality": 2,
+  "files": {
+    "manifest_jsonl": "scripts/examples/laundry-mvp/outputs/reason_batch/transfer_batch7_mock5_20260305_143700_hf/episodes.jsonl",
+    "curated_jsonl": "scripts/examples/laundry-mvp/outputs/reason_batch/transfer_batch7_mock5_20260305_143700_hf/curated.jsonl",
+    "categorized_jsonl": "scripts/examples/laundry-mvp/outputs/reason_batch/transfer_batch7_mock5_20260305_143700_hf/categorized.jsonl"
+  }
+}

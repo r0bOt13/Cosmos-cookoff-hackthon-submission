@@ -1,0 +1,13 @@
+{
+  "name": "laundry_transfer_laundry_seed_humanoid_batch7_02_01_bright_modern_laundry",
+  "video_path": "/tmp/cosmos_transfer_runs/assets/url_laundry_seed_humanoid_batch7_02.mp4",
+  "guidance": 3,
+  "seed": 1,
+  "edge": {
+    "control_weight": 1.0
+  },
+  "vis": {
+    "control_weight": 0.25
+  },
+  "prompt": "A photorealistic modern laundry room with bright neutral daylight, clean white appliances, and tidy countertops. Keep robot embodiment, cloth motion, timing, and camera trajectory unchanged."
+}

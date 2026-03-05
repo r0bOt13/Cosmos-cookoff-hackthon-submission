@@ -1,0 +1,3 @@
+{"episode_id":"rollout_001","completion_time_sec":14.2,"steps":{"pick_clothes":{"success":true},"load_washer":{"success":true},"start_washer":{"success":true}},"failure_tags":[]}
+{"episode_id":"rollout_002","completion_time_sec":0.0,"steps":{"pick_clothes":{"success":true},"load_washer":{"success":false},"start_washer":{"success":false}},"failure_tags":["outside_washer"]}
+{"episode_id":"rollout_003","completion_time_sec":15.7,"steps":{"pick_clothes":{"success":true},"load_washer":{"success":true},"start_washer":{"success":true}},"failure_tags":[]}

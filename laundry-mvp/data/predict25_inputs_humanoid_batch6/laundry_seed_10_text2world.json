@@ -1,0 +1,5 @@
+{
+  "inference_type": "text2world",
+  "name": "laundry_seed_10",
+  "prompt": "A realistic simulation video in a clean laundry closet from a static side camera. A white humanoid robot reaches into a laundry basket, grasps one towel, loads it fully into an open front-load washer, closes the washer door, then presses the start button and briefly verifies machine response. The sequence is uninterrupted, physically stable, and lifelike."
+}

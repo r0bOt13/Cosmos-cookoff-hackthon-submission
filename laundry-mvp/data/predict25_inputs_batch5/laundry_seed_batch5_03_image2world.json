@@ -1,0 +1,6 @@
+{
+  "inference_type": "image2world",
+  "name": "laundry_seed_batch5_03",
+  "prompt": "Photorealistic single household laundry room with one front-load washer and one laundry basket beside the washer. Keep layout fixed to the reference image, keep a single continuous ego-style viewpoint, and keep exactly one humanoid home robot with five-finger hands only. Execute exactly this order: pick one towel from the basket, load towel into the open washer drum, close washer door, press start button, and hold briefly to show activation lights. No grippers, no extra robots, no humans, no cabinet or detergent actions, no scene cuts, no object popping, realistic cloth physics.",
+  "input_path": "/home/robot/batch5_rgb/batch5_03.jpg"
+}

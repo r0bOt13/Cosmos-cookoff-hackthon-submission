@@ -1,0 +1,12 @@
+{
+  "total": 14,
+  "usable_e2e": 9,
+  "keep_but_not_e2e": 0,
+  "reject": 5,
+  "min_quality": 3,
+  "files": {
+    "manifest_jsonl": "scripts/examples/laundry-mvp/outputs/reason_batch/humanoids_batch7_text2video_vm/episodes.jsonl",
+    "curated_jsonl": "scripts/examples/laundry-mvp/outputs/reason_batch/humanoids_batch7_text2video_vm/curated.jsonl",
+    "categorized_jsonl": "scripts/examples/laundry-mvp/outputs/reason_batch/humanoids_batch7_text2video_vm/categorized.jsonl"
+  }
+}

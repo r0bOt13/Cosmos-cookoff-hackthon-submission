@@ -1,0 +1,32 @@
+{
+  "batch_name": "humanoid_batch4",
+  "output_prefix": "laundry_seed_humanoid_batch4",
+  "inference_type": "text2world",
+  "count": 4,
+  "immutable_core": {
+    "scene": "Photorealistic single household laundry room with one front-load washer and one laundry basket placed beside the washer. Keep room layout fixed, washer position fixed, and basket position fixed for the whole clip.",
+    "camera": "Single continuous first-person ego camera mounted on the humanoid body. No cuts, no camera teleport, no viewpoint swaps.",
+    "embodiment": "Exactly one humanoid home robot. If arms are visible, show two humanoid forearms ending in five-finger hands. Never show claw grippers, pincers, detached robot arms, tool-mounted POV, a second robot, or a human operator.",
+    "task": "Perform exactly this sequence: pick one towel from the laundry basket, load the towel into the open washer drum, close the washer door, then press the washer start button and hold briefly to show activation lights.",
+    "negatives": "No cabinet interaction, no detergent handling, no bucket handling, no unrelated chores, no object popping.",
+    "physics": "Realistic cloth deformation, physically plausible hand-object contact, stable geometry."
+  },
+  "mutable_variants": [
+    {
+      "tag": "neutral_white",
+      "details": "Neutral white room light, plain white towel."
+    },
+    {
+      "tag": "cool_daylight",
+      "details": "Cool daylight-balanced room light, light-blue towel."
+    },
+    {
+      "tag": "warm_evening",
+      "details": "Warm indoor room light, beige towel."
+    },
+    {
+      "tag": "soft_shadow",
+      "details": "Soft side-shadow from one window, gray towel."
+    }
+  ]
+}

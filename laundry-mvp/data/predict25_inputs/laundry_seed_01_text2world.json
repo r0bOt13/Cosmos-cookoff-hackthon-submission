@@ -1,0 +1,5 @@
+{
+  "inference_type": "text2world",
+  "name": "laundry_seed_01",
+  "prompt": "A realistic simulation video in a laundry room. A humanoid robot stands in front of an open laundry basket, reaches down with one hand, grasps a single towel, and lifts it smoothly. The washer is visible in frame but untouched. Motion is physically plausible, no camera movement, consistent lighting, no scene cuts."
+}

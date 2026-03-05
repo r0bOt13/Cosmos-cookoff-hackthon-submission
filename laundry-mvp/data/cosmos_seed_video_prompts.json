@@ -1,0 +1,16 @@
+[
+  {
+    "seed_id": "laundry_seed_01",
+    "goal": "pick_clothes",
+    "duration_sec": 8,
+    "camera": "fixed tripod, chest-height, wide shot",
+    "prompt": "A realistic simulation video in a laundry room. A humanoid robot stands in front of an open laundry basket, reaches down with one hand, grasps a single towel, and lifts it smoothly. The washer is visible in frame but untouched. Motion is physically plausible, no camera movement, consistent lighting, no scene cuts."
+  },
+  {
+    "seed_id": "laundry_seed_02",
+    "goal": "load_washer_and_start",
+    "duration_sec": 10,
+    "camera": "fixed tripod, chest-height, wide shot",
+    "prompt": "A realistic simulation video in a laundry room. A humanoid robot holds a towel, inserts it into the open front-loading washer drum, closes the washer door, then presses the start button once. Motion is physically plausible, no camera movement, consistent lighting, no scene cuts."
+  }
+]

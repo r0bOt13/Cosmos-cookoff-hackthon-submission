@@ -1,0 +1,58 @@
+You are grading a simulation video for a humanoid laundry robot task.
+
+Task steps in exact order:
+1) pick_clothes
+2) load_washer
+3) start_washer
+
+Visual style requirements (reference intent):
+- Humanoid robot embodiment (human-like torso/arms/hands).
+- Residential laundry room with front-load washer.
+- Continuous single-shot behavior (no scene cuts or jumps).
+- Physically plausible contact with cloth, washer door, and controls.
+
+Accepted camera modes:
+- Third-person side/external view.
+- First-person/ego view with robot hands visible.
+
+Return STRICT JSON only (no markdown), with this structure:
+{
+  "quality_score": <integer 1-5>,
+  "keep": <true|false>,
+  "step_segments": {
+    "pick_clothes": {"start_sec": <number>, "end_sec": <number>, "success": <true|false>, "notes": "..."},
+    "load_washer": {"start_sec": <number>, "end_sec": <number>, "success": <true|false>, "notes": "..."},
+    "start_washer": {"start_sec": <number>, "end_sec": <number>, "success": <true|false>, "notes": "..."}
+  },
+  "failure_tags": ["missed_grasp" | "cloth_drop" | "outside_washer" | "missed_button" | "collision_or_unstable_motion" | "camera_discontinuity" | "non_humanoid_or_wrong_setup" | "other"],
+  "summary": "one short sentence"
+}
+
+Step definitions:
+- pick_clothes succeeds only if the robot clearly grasps laundry from basket/pile.
+- load_washer succeeds only if laundry is visibly placed inside washer drum.
+- start_washer succeeds only if robot visibly interacts with controls in a way that indicates cycle start (button press or control confirmation), not just standing near panel.
+
+Grading rules:
+- quality_score 5: all steps successful, sharp/clear video, smooth and plausible motion, clear control interaction.
+- quality_score 4: all steps successful with minor visual/motion imperfections, but still clearly usable for motion learning.
+- quality_score 3: sequence mostly complete but one notable issue or ambiguity; do not use 3 for blurry or low-visibility clips.
+- quality_score 2: major failure in one or more required steps, or video quality too blurry/unclear for reliable motion interpretation.
+- quality_score 1: unusable trajectory, clearly wrong setup/embodiment, or severe blur/visual corruption.
+
+Motion evidence gate (required):
+- At least one meaningful action must be clearly visible in the clip:
+  1) picking up cloth/towel,
+  2) closing washer door, or
+  3) pressing/activating washer controls.
+- If none of the above actions is clearly visible, set keep=false and quality_score<=2.
+
+Video quality priority:
+- Favor clips with sharp, stable, readable motion over clips with better scene style but weak visual clarity.
+- If motion-critical frames are blurry/unclear, mark as not good for policy use (keep=false, quality_score<=2).
+
+Set keep=true only if:
+- all three steps are successful
+- quality_score >= 4
+- no major realism issues (camera discontinuity, severe collision, or impossible cloth/contact behavior).
+- at least one motion evidence gate action is clearly visible.

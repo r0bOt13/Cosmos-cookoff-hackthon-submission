@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LaundryEvaluationReport",
+  "type": "object",
+  "required": [
+    "num_episodes",
+    "end_to_end_success_rate",
+    "step_success_rates",
+    "avg_completion_time_sec",
+    "failure_counts"
+  ],
+  "properties": {
+    "num_episodes": {"type": "integer", "minimum": 0},
+    "end_to_end_success_rate": {"type": "number", "minimum": 0, "maximum": 1},
+    "step_success_rates": {
+      "type": "object",
+      "required": ["pick_clothes", "load_washer", "start_washer"],
+      "properties": {
+        "pick_clothes": {"type": "number", "minimum": 0, "maximum": 1},
+        "load_washer": {"type": "number", "minimum": 0, "maximum": 1},
+        "start_washer": {"type": "number", "minimum": 0, "maximum": 1}
+      }
+    },
+    "avg_completion_time_sec": {"type": "number", "minimum": 0},
+    "failure_counts": {"type": "object", "additionalProperties": {"type": "integer", "minimum": 0}}
+  },
+  "additionalProperties": true
+}

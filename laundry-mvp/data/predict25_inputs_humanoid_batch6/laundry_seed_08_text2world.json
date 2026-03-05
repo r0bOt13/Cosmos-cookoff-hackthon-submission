@@ -1,0 +1,5 @@
+{
+  "inference_type": "text2world",
+  "name": "laundry_seed_08",
+  "prompt": "A realistic simulation video in a bright residential laundry room from a stable third-person side camera. A white humanoid household robot opens a front-load washer door, picks one shirt from a white laundry basket, places it inside the drum, closes the door, presses the start control, and pauses to confirm the washer starts. Motion is smooth and physically plausible with no scene cuts."
+}

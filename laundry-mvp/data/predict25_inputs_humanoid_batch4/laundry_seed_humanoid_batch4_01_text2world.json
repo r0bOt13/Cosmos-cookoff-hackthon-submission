@@ -1,0 +1,13 @@
+{
+  "inference_type": "text2world",
+  "name": "laundry_seed_humanoid_batch4_01",
+  "prompt": "Photorealistic single household laundry room with one front-load washer and one 
+   and basket position fixed for the whole clip. No cuts, no camera teleport, no viewpoint swaps.
+   Neutral white room light, plain white towel. A white and black humanoid robot stnading next to the washer and picking 
+   up a towel from the basket and loading it into the washer. Perform exactly this
+   sequence: pick one towel from the laundry basket, load the towel into the open washer drum, 
+   close the washer door, then press the washer start button and hold briefly to show activation lights. 
+   No cabinet interaction, no detergent handling, no bucket handling, no unrelated chores, no object popping.
+    Realistic cloth deformation, physically plausible hand-object contact, stable geometry."
+
+}

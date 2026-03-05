@@ -1,0 +1,5 @@
+{
+  "inference_type": "text2world",
+  "name": "laundry_seed_13",
+  "prompt": "A realistic simulation video from first-person humanoid robot camera with hands visible. In a compact laundry space, the robot picks clothes from a white basket, pushes them into a front-loading washer, closes the round washer door, then presses a start control on the panel and waits one moment for confirmation. The video remains single-shot with consistent lighting and plausible interaction dynamics."
+}

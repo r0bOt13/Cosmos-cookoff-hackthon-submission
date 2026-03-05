@@ -1,0 +1,5 @@
+{
+  "inference_type": "text2world",
+  "name": "laundry_seed_humanoid_batch3_03",
+  "prompt": "High-detail over-shoulder ego-view from a single humanoid service robot in a neutral-lit gray-and-white laundry room. Required behavior is strictly constrained to three steps in order: pick one shirt from basket, insert shirt into washer drum, close washer door and press start button. Exclude all other actions and props: no bucket movement, no cabinet usage, no detergent interaction, no additional manipulation tasks. One continuous shot, no cuts, no object popping, no duplicate limbs, realistic contact and cloth physics, with visible confirmation that washer starts."
+}

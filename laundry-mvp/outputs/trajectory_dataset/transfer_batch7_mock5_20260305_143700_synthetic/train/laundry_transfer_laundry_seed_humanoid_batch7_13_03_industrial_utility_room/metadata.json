@@ -1,0 +1,22 @@
+{
+  "episode_id": "laundry_transfer_laundry_seed_humanoid_batch7_13_03_industrial_utility_room",
+  "split": "train",
+  "task_text": "Perform laundry task: pick_clothes, load_washer, start_washer.",
+  "real_robot_task": "collect_real_robot_imitation_trajectory",
+  "policy_role": "imitation",
+  "policy_weight": 1.0,
+  "quality_score": 5,
+  "value_target": 5.0,
+  "step_success": {
+    "pick_clothes": true,
+    "load_washer": true,
+    "start_washer": true
+  },
+  "all_steps_success": true,
+  "failure_tags": [],
+  "reason_summary": "The robot successfully completes all three steps of the task with smooth, precise motions and clear interactions with the laundry and controls.",
+  "video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_13_03_industrial_utility_room.mp4",
+  "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_13_03_industrial_utility_room.mp4",
+  "state_path": "/home/robot/Projects/cosmos/cookbook/cosmos-cookbook/scripts/examples/laundry-mvp/outputs/synthetic_trajectories/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_13_03_industrial_utility_room_state.npz",
+  "action_path": "/home/robot/Projects/cosmos/cookbook/cosmos-cookbook/scripts/examples/laundry-mvp/outputs/synthetic_trajectories/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_13_03_industrial_utility_room_action.npz"
+}

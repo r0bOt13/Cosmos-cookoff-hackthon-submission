@@ -1,0 +1,5 @@
+{
+  "inference_type": "text2world",
+  "name": "laundry_seed_humanoid_batch7_07",
+  "prompt": "Photorealistic robotics simulation in one spacious modern laundry room, single continuous shot. Exactly one front-load washer is visible and exactly one laundry basket is beside the washer. Exactly one humanoid service robot is present. No additional people or robots appear. The robot has a simple neutral industrial design with a smooth helmet-like head and minimal facial detail. The robot performs the full sequence in order without stopping: open washer door, pick one towel from the basket, shake the towel once, place the towel fully into the washer drum, close the washer door completely, press the start button, then pause briefly to show washer activation. Motion is continuous and purposeful with realistic timing. Cloth behavior and hand-object contact are physically plausible. Stable geometry, no scene cuts, no object popping, no unrelated actions."
+}

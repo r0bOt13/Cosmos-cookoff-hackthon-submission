@@ -1,0 +1,5 @@
+{
+  "inference_type": "text2world",
+  "name": "laundry_seed_humanoid_batch3_04",
+  "prompt": "Photorealistic chest-mounted ego perspective from one humanoid household robot in a cool white modern laundry room with clear view of basket and washer controls. Execute exactly this sequence and nothing else: grasp one shirt from basket, place shirt into washer, close door, press start. Strict constraints: no bucket, no cabinet doors, no detergent bottle, no unrelated chores, no extra robots, no human presence. Maintain temporal continuity in a single shot, with accurate hand trajectories, realistic cloth behavior, and explicit start-button activation feedback."
+}

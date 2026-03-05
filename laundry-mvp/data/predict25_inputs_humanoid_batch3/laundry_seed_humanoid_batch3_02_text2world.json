@@ -1,0 +1,5 @@
+{
+  "inference_type": "text2world",
+  "name": "laundry_seed_humanoid_batch3_02",
+  "prompt": "Photorealistic first-person head-level ego camera from one humanoid domestic robot in a warm daylight laundry room with light oak cabinets. Perform exactly and only this ordered sequence: pick one shirt from the basket, load it into the front-load washer, close the door, press start. Hard negative constraints: no bucket retrieval, no cabinet opening, no detergent handling, no side tasks, no second robot, no human. Keep continuous single-take motion, physically plausible kinematics, realistic cloth dynamics, and clear button press with washer activation indicator."
+}

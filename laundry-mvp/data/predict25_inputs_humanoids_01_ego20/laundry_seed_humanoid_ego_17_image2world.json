@@ -1,0 +1,6 @@
+{
+  "inference_type": "image2world",
+  "name": "laundry_seed_humanoid_ego_17",
+  "prompt": "Photorealistic laundry-room robotics simulation in ego perspective. Camera: first-person head camera with slight natural sway, focused on basket-to-washer transfer. Environment: light oak cabinets, black veined marble counters, warm neutral walls. Lighting: warm afternoon sunlight with mild golden highlights. A humanoid household robot performs the full 3-step task in one continuous take: pick one shirt from the laundry basket, load it into a front-load washer drum, close the washer door, press start, and hold briefly to confirm activation lights. Maintain stable hand-object contact, realistic cloth deformation, consistent geometry, and strict temporal continuity with no cuts, no teleporting, no duplicate limbs, and no object popping.",
+  "input_path": "/home/robot/exmp_image_rgb/humanoid_4.jpg"
+}

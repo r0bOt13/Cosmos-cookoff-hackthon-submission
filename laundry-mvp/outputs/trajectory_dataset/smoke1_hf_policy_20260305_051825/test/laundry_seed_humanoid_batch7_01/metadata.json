@@ -1,0 +1,24 @@
+{
+  "episode_id": "laundry_seed_humanoid_batch7_01",
+  "split": "test",
+  "task_text": "Perform laundry task: pick_clothes, load_washer, start_washer.",
+  "real_robot_task": "collect_targeted_recovery_demonstration",
+  "policy_role": "recovery",
+  "policy_weight": 0.5,
+  "quality_score": 1,
+  "value_target": 1.0,
+  "step_success": {
+    "pick_clothes": false,
+    "load_washer": false,
+    "start_washer": false
+  },
+  "all_steps_success": false,
+  "failure_tags": [
+    "other"
+  ],
+  "reason_summary": "reason2_error: <urlopen error [Errno 111] Connection refused>",
+  "video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/humanoids_batch7_text2video/laundry_seed_humanoid_batch7_01.mp4",
+  "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/humanoids_batch7_text2video/laundry_seed_humanoid_batch7_01.mp4",
+  "state_path": "placeholder/states/laundry_seed_humanoid_batch7_01.npz",
+  "action_path": "placeholder/actions/laundry_seed_humanoid_batch7_01.npz"
+}

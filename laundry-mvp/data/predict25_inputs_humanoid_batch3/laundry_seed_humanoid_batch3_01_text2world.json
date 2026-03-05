@@ -1,0 +1,5 @@
+{
+  "inference_type": "text2world",
+  "name": "laundry_seed_humanoid_batch3_01",
+  "prompt": "Photorealistic ego-view video from a single humanoid household robot in a bright residential laundry room. Task is strictly limited to exactly three steps in order: (1) pick one shirt from a laundry basket, (2) place the shirt into a front-load washer drum, (3) close the washer door and press the start button. Hard constraints: one humanoid robot only; no bucket handling; no cabinet interaction; no detergent bottle use; no extra chores; no extra robots; no humans. Continuous single shot with no cuts, realistic hand-object contact, realistic cloth deformation, stable geometry, and no teleporting. End condition: start-button press and visible washer activation lights."
+}

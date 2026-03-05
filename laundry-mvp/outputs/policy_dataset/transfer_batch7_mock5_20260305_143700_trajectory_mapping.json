@@ -1,0 +1,254 @@
+{
+  "notes": [
+    "Fill state_path and action_path with real local trajectory files for each episode_id.",
+    "Paths should point to local .npz files accessible from the training/export machine."
+  ],
+  "episodes": {
+    "laundry_transfer_laundry_seed_humanoid_batch7_04_01_bright_modern_laundry": {
+      "state_path": "",
+      "action_path": "",
+      "split": "train",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_04_01_bright_modern_laundry.mp4"
+    },
+    "laundry_transfer_laundry_seed_humanoid_batch7_01_05_sunlit_window_shadows": {
+      "state_path": "",
+      "action_path": "",
+      "split": "train",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_01_05_sunlit_window_shadows.mp4"
+    },
+    "laundry_transfer_laundry_seed_humanoid_batch7_07_01_bright_modern_laundry": {
+      "state_path": "",
+      "action_path": "",
+      "split": "train",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_07_01_bright_modern_laundry.mp4"
+    },
+    "laundry_transfer_laundry_seed_humanoid_batch7_14_01_bright_modern_laundry": {
+      "state_path": "",
+      "action_path": "",
+      "split": "train",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_14_01_bright_modern_laundry.mp4"
+    },
+    "laundry_transfer_laundry_seed_humanoid_batch7_11_05_sunlit_window_shadows": {
+      "state_path": "",
+      "action_path": "",
+      "split": "train",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_11_05_sunlit_window_shadows.mp4"
+    },
+    "laundry_transfer_laundry_seed_humanoid_batch7_11_04_cool_fluorescent_night": {
+      "state_path": "",
+      "action_path": "",
+      "split": "train",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_11_04_cool_fluorescent_night.mp4"
+    },
+    "laundry_transfer_laundry_seed_humanoid_batch7_12_05_sunlit_window_shadows": {
+      "state_path": "",
+      "action_path": "",
+      "split": "train",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_12_05_sunlit_window_shadows.mp4"
+    },
+    "laundry_transfer_laundry_seed_humanoid_batch7_07_05_sunlit_window_shadows": {
+      "state_path": "",
+      "action_path": "",
+      "split": "train",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_07_05_sunlit_window_shadows.mp4"
+    },
+    "laundry_transfer_laundry_seed_humanoid_batch7_03_01_bright_modern_laundry": {
+      "state_path": "",
+      "action_path": "",
+      "split": "train",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_03_01_bright_modern_laundry.mp4"
+    },
+    "laundry_transfer_laundry_seed_humanoid_batch7_13_02_warm_evening_laundry": {
+      "state_path": "",
+      "action_path": "",
+      "split": "train",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_13_02_warm_evening_laundry.mp4"
+    },
+    "laundry_transfer_laundry_seed_humanoid_batch7_11_01_bright_modern_laundry": {
+      "state_path": "",
+      "action_path": "",
+      "split": "train",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_11_01_bright_modern_laundry.mp4"
+    },
+    "laundry_transfer_laundry_seed_humanoid_batch7_12_03_industrial_utility_room": {
+      "state_path": "",
+      "action_path": "",
+      "split": "train",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_12_03_industrial_utility_room.mp4"
+    },
+    "laundry_transfer_laundry_seed_humanoid_batch7_11_03_industrial_utility_room": {
+      "state_path": "",
+      "action_path": "",
+      "split": "train",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_11_03_industrial_utility_room.mp4"
+    },
+    "laundry_transfer_laundry_seed_humanoid_batch7_10_03_industrial_utility_room": {
+      "state_path": "",
+      "action_path": "",
+      "split": "train",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_10_03_industrial_utility_room.mp4"
+    },
+    "laundry_transfer_laundry_seed_humanoid_batch7_09_01_bright_modern_laundry": {
+      "state_path": "",
+      "action_path": "",
+      "split": "train",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_09_01_bright_modern_laundry.mp4"
+    },
+    "laundry_transfer_laundry_seed_humanoid_batch7_13_04_cool_fluorescent_night": {
+      "state_path": "",
+      "action_path": "",
+      "split": "train",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_13_04_cool_fluorescent_night.mp4"
+    },
+    "laundry_transfer_laundry_seed_humanoid_batch7_13_05_sunlit_window_shadows": {
+      "state_path": "",
+      "action_path": "",
+      "split": "train",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_13_05_sunlit_window_shadows.mp4"
+    },
+    "laundry_transfer_laundry_seed_humanoid_batch7_12_01_bright_modern_laundry": {
+      "state_path": "",
+      "action_path": "",
+      "split": "train",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_12_01_bright_modern_laundry.mp4"
+    },
+    "laundry_transfer_laundry_seed_humanoid_batch7_09_02_warm_evening_laundry": {
+      "state_path": "",
+      "action_path": "",
+      "split": "train",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_09_02_warm_evening_laundry.mp4"
+    },
+    "laundry_transfer_laundry_seed_humanoid_batch7_11_02_warm_evening_laundry": {
+      "state_path": "",
+      "action_path": "",
+      "split": "train",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_11_02_warm_evening_laundry.mp4"
+    },
+    "laundry_transfer_laundry_seed_humanoid_batch7_10_05_sunlit_window_shadows": {
+      "state_path": "",
+      "action_path": "",
+      "split": "train",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_10_05_sunlit_window_shadows.mp4"
+    },
+    "laundry_transfer_laundry_seed_humanoid_batch7_13_01_bright_modern_laundry": {
+      "state_path": "",
+      "action_path": "",
+      "split": "train",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_13_01_bright_modern_laundry.mp4"
+    },
+    "laundry_transfer_laundry_seed_humanoid_batch7_14_02_warm_evening_laundry": {
+      "state_path": "",
+      "action_path": "",
+      "split": "train",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_14_02_warm_evening_laundry.mp4"
+    },
+    "laundry_transfer_laundry_seed_humanoid_batch7_12_04_cool_fluorescent_night": {
+      "state_path": "",
+      "action_path": "",
+      "split": "train",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_12_04_cool_fluorescent_night.mp4"
+    },
+    "laundry_transfer_laundry_seed_humanoid_batch7_10_04_cool_fluorescent_night": {
+      "state_path": "",
+      "action_path": "",
+      "split": "train",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_10_04_cool_fluorescent_night.mp4"
+    },
+    "laundry_transfer_laundry_seed_humanoid_batch7_10_01_bright_modern_laundry": {
+      "state_path": "",
+      "action_path": "",
+      "split": "train",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_10_01_bright_modern_laundry.mp4"
+    },
+    "laundry_transfer_laundry_seed_humanoid_batch7_14_04_cool_fluorescent_night": {
+      "state_path": "",
+      "action_path": "",
+      "split": "train",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_14_04_cool_fluorescent_night.mp4"
+    },
+    "laundry_transfer_laundry_seed_humanoid_batch7_13_03_industrial_utility_room": {
+      "state_path": "",
+      "action_path": "",
+      "split": "train",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_13_03_industrial_utility_room.mp4"
+    },
+    "laundry_transfer_laundry_seed_humanoid_batch7_01_04_cool_fluorescent_night": {
+      "state_path": "",
+      "action_path": "",
+      "split": "train",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_01_04_cool_fluorescent_night.mp4"
+    },
+    "laundry_transfer_laundry_seed_humanoid_batch7_01_01_bright_modern_laundry": {
+      "state_path": "",
+      "action_path": "",
+      "split": "train",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_01_01_bright_modern_laundry.mp4"
+    },
+    "laundry_transfer_laundry_seed_humanoid_batch7_14_03_industrial_utility_room": {
+      "state_path": "",
+      "action_path": "",
+      "split": "train",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_14_03_industrial_utility_room.mp4"
+    },
+    "laundry_transfer_laundry_seed_humanoid_batch7_12_02_warm_evening_laundry": {
+      "state_path": "",
+      "action_path": "",
+      "split": "train",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_12_02_warm_evening_laundry.mp4"
+    },
+    "laundry_transfer_laundry_seed_humanoid_batch7_03_02_warm_evening_laundry": {
+      "state_path": "",
+      "action_path": "",
+      "split": "val",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_03_02_warm_evening_laundry.mp4"
+    },
+    "laundry_transfer_laundry_seed_humanoid_batch7_03_03_industrial_utility_room": {
+      "state_path": "",
+      "action_path": "",
+      "split": "val",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_03_03_industrial_utility_room.mp4"
+    },
+    "laundry_transfer_laundry_seed_humanoid_batch7_03_05_sunlit_window_shadows": {
+      "state_path": "",
+      "action_path": "",
+      "split": "val",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_03_05_sunlit_window_shadows.mp4"
+    },
+    "laundry_transfer_laundry_seed_humanoid_batch7_09_04_cool_fluorescent_night": {
+      "state_path": "",
+      "action_path": "",
+      "split": "val",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_09_04_cool_fluorescent_night.mp4"
+    },
+    "laundry_transfer_laundry_seed_humanoid_batch7_09_05_sunlit_window_shadows": {
+      "state_path": "",
+      "action_path": "",
+      "split": "test",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_09_05_sunlit_window_shadows.mp4"
+    },
+    "laundry_transfer_laundry_seed_humanoid_batch7_10_02_warm_evening_laundry": {
+      "state_path": "",
+      "action_path": "",
+      "split": "test",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_10_02_warm_evening_laundry.mp4"
+    },
+    "laundry_transfer_laundry_seed_humanoid_batch7_01_03_industrial_utility_room": {
+      "state_path": "",
+      "action_path": "",
+      "split": "test",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_01_03_industrial_utility_room.mp4"
+    },
+    "laundry_transfer_laundry_seed_humanoid_batch7_03_04_cool_fluorescent_night": {
+      "state_path": "",
+      "action_path": "",
+      "split": "test",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_03_04_cool_fluorescent_night.mp4"
+    },
+    "laundry_transfer_laundry_seed_humanoid_batch7_14_05_sunlit_window_shadows": {
+      "state_path": "",
+      "action_path": "",
+      "split": "test",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/transfer_batch7_mock5_20260305_143700/laundry_transfer_laundry_seed_humanoid_batch7_14_05_sunlit_window_shadows.mp4"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "inference_type": "text2world",
+  "name": "laundry_seed_humanoid_batch2_01",
+  "prompt": "Photorealistic first-person ego-view simulation from a humanoid household robot in a bright residential laundry room. do not show any industrial gripper robot, extra robot, or human operator. The robot performs one continuous 3-step laundry task: picks one shirt from a white laundry basket, loads it into a front-load washer drum, closes the washer door, presses the start control, and pauses to confirm activation lights. Keep temporally coherent motion, realistic cloth deformation, accurate hand-object contact, and no scene cuts or teleporting."
+}

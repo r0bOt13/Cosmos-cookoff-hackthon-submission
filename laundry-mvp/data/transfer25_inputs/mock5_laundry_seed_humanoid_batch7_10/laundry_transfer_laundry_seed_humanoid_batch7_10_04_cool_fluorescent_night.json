@@ -1,0 +1,13 @@
+{
+  "name": "laundry_transfer_laundry_seed_humanoid_batch7_10_04_cool_fluorescent_night",
+  "video_path": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/humanoids_batch7_text2video/laundry_seed_humanoid_batch7_10.mp4",
+  "guidance": 3,
+  "seed": 4,
+  "edge": {
+    "control_weight": 1.0
+  },
+  "vis": {
+    "control_weight": 0.2
+  },
+  "prompt": "A realistic laundry room under cool fluorescent nighttime lighting with mild glare and harder contrast. Do not alter robot kinematics, cloth path, or camera motion."
+}

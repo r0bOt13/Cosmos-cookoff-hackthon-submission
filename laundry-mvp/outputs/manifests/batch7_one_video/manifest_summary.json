@@ -1,0 +1,10 @@
+{
+  "total_input": 1,
+  "accepted": 1,
+  "train": 0,
+  "val": 0,
+  "test": 1,
+  "min_quality": 2,
+  "required_steps": [],
+  "ignore_model_keep": false
+}

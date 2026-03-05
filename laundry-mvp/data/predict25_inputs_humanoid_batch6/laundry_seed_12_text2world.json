@@ -1,0 +1,5 @@
+{
+  "inference_type": "text2world",
+  "name": "laundry_seed_12",
+  "prompt": "A realistic simulation video from an ego first-person robot viewpoint in a residential laundry room. Humanoid arms and gloves are visible while the robot opens the washer, picks one clothing item from a nearby bin, loads it into the drum, closes the washer door, interacts with controls, and starts the wash cycle. Smooth continuous behavior, realistic cloth physics, no scene cuts."
+}

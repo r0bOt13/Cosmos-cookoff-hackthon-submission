@@ -1,0 +1,5 @@
+{
+  "inference_type": "text2world",
+  "name": "laundry_seed_02",
+  "prompt": "A realistic simulation video in a laundry room. A humanoid robot holds a towel, inserts it into the open front-loading washer drum, closes the washer door, then presses the start button once. Motion is physically plausible, no camera movement, consistent lighting, no scene cuts."
+}

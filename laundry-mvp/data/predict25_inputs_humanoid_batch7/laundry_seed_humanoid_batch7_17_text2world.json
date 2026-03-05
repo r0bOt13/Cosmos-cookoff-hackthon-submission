@@ -1,0 +1,5 @@
+{
+  "inference_type": "text2world",
+  "name": "laundry_seed_humanoid_batch7_17",
+  "prompt": "A high-end luxury laundry room with polished marble floors, warm ambient lighting, and rich wood cabinetry. Exactly one front-load washer is visible and one gray laundry basket is beside it. Exactly one humanoid service robot is present. The robot has a plain industrial body with a smooth featureless helmet; no human face, no eyes, no mouth, no nose, no skin, no expression, no facial animation. Keep robot appearance fully mechanical. Stable continuous third-person cinematic viewpoint with no cuts and no camera teleportation. Task sequence in exact order: open washer door, pick one white towel from basket using five-finger humanoid hands, shake once to detangle, place towel fully into washer drum, close washer door fully, press start button, hold briefly to show activation light. Realistic cloth deformation, physically plausible hand-object contact, stable geometry, no object popping, no unrelated actions. Object identity lock: basket remains rigid on floor, towel remains separate cloth object, never merge or morph."
+}

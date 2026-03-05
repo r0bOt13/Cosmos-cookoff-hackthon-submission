@@ -1,0 +1,12 @@
+{
+  "total": 1,
+  "usable_e2e": 0,
+  "keep_but_not_e2e": 0,
+  "reject": 1,
+  "min_quality": 0,
+  "files": {
+    "manifest_jsonl": "scripts/examples/laundry-mvp/outputs/reason_batch/smoke1_hf_policy_20260305_051825/episodes.jsonl",
+    "curated_jsonl": "scripts/examples/laundry-mvp/outputs/reason_batch/smoke1_hf_policy_20260305_051825/curated.jsonl",
+    "categorized_jsonl": "scripts/examples/laundry-mvp/outputs/reason_batch/smoke1_hf_policy_20260305_051825/categorized.jsonl"
+  }
+}

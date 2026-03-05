@@ -1,0 +1,5 @@
+{
+  "inference_type": "text2world",
+  "name": "laundry_seed_humanoid_batch2_04",
+  "prompt": "Photorealistic chest-level ego-camera video from a single humanoid domestic robot in a residential laundry space with cool white lighting and clear visibility of basket and washer controls. Strict embodiment requirement: one humanoid robot only, no separate gripper robot, no duplicate humanoid, no human. The robot completes all three steps in one continuous shot: picks one garment, loads it into the front-load washer, closes the door, presses start, and confirms the washer begins. Preserve temporal continuity, realistic cloth physics, and accurate contact between hands, garment, door, and controls."
+}

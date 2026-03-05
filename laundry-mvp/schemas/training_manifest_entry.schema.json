@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LaundryTrainingManifestEntry",
+  "type": "object",
+  "required": ["episode_id", "video_uri", "state_path", "action_path", "reason2_score", "value_target"],
+  "properties": {
+    "episode_id": {"type": "string"},
+    "video_uri": {"type": "string"},
+    "state_path": {"type": "string"},
+    "action_path": {"type": "string"},
+    "reason2_score": {"$ref": "reason2_score.schema.json"},
+    "value_target": {"type": "number"}
+  },
+  "additionalProperties": true
+}

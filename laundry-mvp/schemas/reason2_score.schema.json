@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Reason2LaundryScore",
+  "type": "object",
+  "required": ["quality_score", "keep", "step_segments", "failure_tags", "summary"],
+  "properties": {
+    "quality_score": {"type": "integer", "minimum": 1, "maximum": 5},
+    "keep": {"type": "boolean"},
+    "step_segments": {
+      "type": "object",
+      "required": ["pick_clothes", "load_washer", "start_washer"],
+      "properties": {
+        "pick_clothes": {"$ref": "#/$defs/step"},
+        "load_washer": {"$ref": "#/$defs/step"},
+        "start_washer": {"$ref": "#/$defs/step"}
+      }
+    },
+    "failure_tags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "missed_grasp",
+          "cloth_drop",
+          "outside_washer",
+          "missed_button",
+          "collision_or_unstable_motion",
+          "other"
+        ]
+      }
+    },
+    "summary": {"type": "string"}
+  },
+  "$defs": {
+    "step": {
+      "type": "object",
+      "required": ["start_sec", "end_sec", "success", "notes"],
+      "properties": {
+        "start_sec": {"type": "number", "minimum": 0},
+        "end_sec": {"type": "number", "minimum": 0},
+        "success": {"type": "boolean"},
+        "notes": {"type": "string"}
+      }
+    }
+  },
+  "additionalProperties": true
+}

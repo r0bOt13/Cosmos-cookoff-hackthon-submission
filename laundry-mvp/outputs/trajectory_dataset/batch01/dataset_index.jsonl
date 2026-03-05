@@ -1,0 +1,3 @@
+{"episode_id": "laundry_seed_04", "split": "train", "episode_dir": "scripts/examples/laundry-mvp/outputs/trajectory_dataset/batch01/train/laundry_seed_04", "has_video": false, "has_state": false, "has_action": false, "trajectory_ready": false}
+{"episode_id": "laundry_seed_02", "split": "train", "episode_dir": "scripts/examples/laundry-mvp/outputs/trajectory_dataset/batch01/train/laundry_seed_02", "has_video": false, "has_state": false, "has_action": false, "trajectory_ready": false}
+{"episode_id": "laundry_seed_05", "split": "test", "episode_dir": "scripts/examples/laundry-mvp/outputs/trajectory_dataset/batch01/test/laundry_seed_05", "has_video": false, "has_state": false, "has_action": false, "trajectory_ready": false}

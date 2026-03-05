@@ -1,0 +1,5 @@
+{
+  "inference_type": "text2world",
+  "name": "laundry_seed_humanoid_batch2_02",
+  "prompt": "Photorealistic ego-view video from a head-mounted camera on a humanoid household robot in a modern laundry room with warm daylight. Humanoid-only embodiment lock: no robotic arm gripper rig, no extra humanoid, no person visible. In a single uncut take, the robot reaches to a basket, grasps one clothing item, places it into a front-load washer, closes the door fully, presses the start button, and briefly observes washer startup. Motion must be physically plausible with stable geometry, realistic cloth behavior, and consistent object permanence."
+}

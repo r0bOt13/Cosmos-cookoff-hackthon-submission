@@ -1,0 +1,28 @@
+{
+  "quality_score": 0,
+  "keep": false,
+  "step_segments": {
+    "pick_clothes": {
+      "start_sec": 0.0,
+      "end_sec": 0.0,
+      "success": false,
+      "notes": "dry_run"
+    },
+    "load_washer": {
+      "start_sec": 0.0,
+      "end_sec": 0.0,
+      "success": false,
+      "notes": "dry_run"
+    },
+    "start_washer": {
+      "start_sec": 0.0,
+      "end_sec": 0.0,
+      "success": false,
+      "notes": "dry_run"
+    }
+  },
+  "failure_tags": [
+    "other"
+  ],
+  "summary": "dry_run"
+}

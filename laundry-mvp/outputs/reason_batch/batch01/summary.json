@@ -1,0 +1,12 @@
+{
+  "total": 7,
+  "usable_e2e": 3,
+  "keep_but_not_e2e": 0,
+  "reject": 4,
+  "min_quality": 4,
+  "files": {
+    "manifest_jsonl": "scripts/examples/laundry-mvp/outputs/reason_batch/batch01/episodes.jsonl",
+    "curated_jsonl": "scripts/examples/laundry-mvp/outputs/reason_batch/batch01/curated.jsonl",
+    "categorized_jsonl": "scripts/examples/laundry-mvp/outputs/reason_batch/batch01/categorized.jsonl"
+  }
+}

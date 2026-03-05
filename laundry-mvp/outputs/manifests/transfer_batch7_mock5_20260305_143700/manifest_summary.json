@@ -1,0 +1,14 @@
+{
+  "total_input": 55,
+  "accepted": 41,
+  "train": 32,
+  "val": 4,
+  "test": 5,
+  "min_quality": 2,
+  "required_steps": [
+    "pick_clothes",
+    "load_washer",
+    "start_washer"
+  ],
+  "ignore_model_keep": false
+}

@@ -1,0 +1,13 @@
+{
+  "name": "laundry_transfer_laundry_seed_humanoid_batch7_10_02_warm_evening_laundry",
+  "video_path": "/tmp/cosmos_transfer_runs/assets/url_laundry_seed_humanoid_batch7_10.mp4",
+  "guidance": 3,
+  "seed": 2,
+  "edge": {
+    "control_weight": 1.0
+  },
+  "vis": {
+    "control_weight": 0.2
+  },
+  "prompt": "A realistic laundry room in warm late-evening indoor lighting with amber highlights and soft shadows. Preserve all robot-object interactions and exact motion sequence from the source video."
+}

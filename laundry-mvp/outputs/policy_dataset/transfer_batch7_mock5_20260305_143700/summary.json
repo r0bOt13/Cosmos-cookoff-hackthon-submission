@@ -1,0 +1,14 @@
+{
+  "manifest_dir": "scripts/examples/laundry-mvp/outputs/manifests/transfer_batch7_mock5_20260305_143700",
+  "policy_tasks_jsonl": "scripts/examples/laundry-mvp/outputs/policy_conversion/transfer_batch7_mock5_20260305_143700_policy_tasks.jsonl",
+  "output_dir": "scripts/examples/laundry-mvp/outputs/policy_dataset/transfer_batch7_mock5_20260305_143700",
+  "total_rows": 41,
+  "split_counts": {
+    "train": 32,
+    "val": 4,
+    "test": 5
+  },
+  "trajectory_ready": 0,
+  "trajectory_missing_or_placeholder": 41,
+  "strict_real_trajectories": true
+}

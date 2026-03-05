@@ -1,0 +1,3 @@
+{"episode_id":"ep_0001","video_uri":"https://example.com/laundry/ep_0001.mp4","state_path":"data/states/ep_0001.npz","action_path":"data/actions/ep_0001.npz","sim_seed":101,"success_flag":true}
+{"episode_id":"ep_0002","video_uri":"https://example.com/laundry/ep_0002.mp4","state_path":"data/states/ep_0002.npz","action_path":"data/actions/ep_0002.npz","sim_seed":102,"success_flag":true}
+{"episode_id":"ep_0003","video_uri":"https://example.com/laundry/ep_0003.mp4","state_path":"data/states/ep_0003.npz","action_path":"data/actions/ep_0003.npz","sim_seed":103,"success_flag":false}

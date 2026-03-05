@@ -1,0 +1,26 @@
+{
+  "notes": [
+    "Fill state_path and action_path with real local trajectory files for each episode_id.",
+    "Paths should point to local .npz files accessible from the training/export machine."
+  ],
+  "episodes": {
+    "laundry_seed_04": {
+      "state_path": "/home/robot/Projects/cosmos/cookbook/cosmos-cookbook/scripts/examples/laundry-mvp/data/trajectories/batch01/states/laundry_seed_04.json",
+      "action_path": "/home/robot/Projects/cosmos/cookbook/cosmos-cookbook/scripts/examples/laundry-mvp/data/trajectories/batch01/actions/laundry_seed_04.json",
+      "split": "train",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/laundry_seed_04.mp4"
+    },
+    "laundry_seed_02": {
+      "state_path": "/home/robot/Projects/cosmos/cookbook/cosmos-cookbook/scripts/examples/laundry-mvp/data/trajectories/batch01/states/laundry_seed_02.json",
+      "action_path": "/home/robot/Projects/cosmos/cookbook/cosmos-cookbook/scripts/examples/laundry-mvp/data/trajectories/batch01/actions/laundry_seed_02.json",
+      "split": "train",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/laundry_seed_02.mp4"
+    },
+    "laundry_seed_05": {
+      "state_path": "/home/robot/Projects/cosmos/cookbook/cosmos-cookbook/scripts/examples/laundry-mvp/data/trajectories/batch01/states/laundry_seed_05.json",
+      "action_path": "/home/robot/Projects/cosmos/cookbook/cosmos-cookbook/scripts/examples/laundry-mvp/data/trajectories/batch01/actions/laundry_seed_05.json",
+      "split": "test",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/laundry_seed_05.mp4"
+    }
+  }
+}

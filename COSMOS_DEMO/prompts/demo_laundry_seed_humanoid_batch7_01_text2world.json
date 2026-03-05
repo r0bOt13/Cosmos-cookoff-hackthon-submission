@@ -1,0 +1,5 @@
+{
+  "inference_type": "text2world",
+  "name": "laundry_seed_humanoid_batch7_01",
+  "prompt": "This scene depicts a photo realistic laundry-room robotics simulation. A good sized laundry room with one front-load washer and one front load dryer, there a laundry basket right next to the machines in the room, the room has a small window, some racks of shelfs beside it and some cabinets, A slender black and white robot is in the room, picking up the towel form the laundry basket and loading it in the washer, and then starting it. The robot has smooth movements, clean motions, it picks up the towel, shakes a little to detangle it and then loads it in the washer. everything else is the room is steady, luxury settings, nice finishes on the cabinets, The robot seems focused on the task it is working on. keep phyical plausiblity no unrealistic motions, only one robot in the frame."
+}

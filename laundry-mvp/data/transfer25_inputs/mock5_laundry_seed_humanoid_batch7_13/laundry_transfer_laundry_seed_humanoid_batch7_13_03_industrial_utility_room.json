@@ -1,0 +1,13 @@
+{
+  "name": "laundry_transfer_laundry_seed_humanoid_batch7_13_03_industrial_utility_room",
+  "video_path": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/humanoids_batch7_text2video/laundry_seed_humanoid_batch7_13.mp4",
+  "guidance": 3,
+  "seed": 3,
+  "edge": {
+    "control_weight": 1.0
+  },
+  "vis": {
+    "control_weight": 0.35
+  },
+  "prompt": "A realistic industrial utility-room laundry setting with concrete floor, metal shelving, and practical fixtures. Keep geometry, motion, and temporal ordering identical to the source."
+}

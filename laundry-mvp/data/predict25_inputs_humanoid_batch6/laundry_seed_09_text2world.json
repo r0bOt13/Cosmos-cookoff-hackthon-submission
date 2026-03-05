@@ -1,0 +1,5 @@
+{
+  "inference_type": "text2world",
+  "name": "laundry_seed_09",
+  "prompt": "A realistic simulation video in a narrow home laundry room from a fixed third-person external view. A humanoid robot with two hands gathers two small garments from a basket, inserts both into a front-loading washer drum, swings the door shut, rotates or taps the control panel, and clearly starts the cycle. Continuous single-shot action, realistic cloth dynamics, and consistent daylight lighting."
+}

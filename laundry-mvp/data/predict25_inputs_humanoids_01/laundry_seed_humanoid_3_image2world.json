@@ -1,0 +1,6 @@
+{
+  "inference_type": "image2world",
+  "name": "laundry_seed_humanoid_3",
+  "prompt": "Photorealistic laundry-room robotics simulation. Camera: locked frontal wide shot with washer and basket both visible. Environment: dark walnut cabinets, beige marble counters, brushed metal fixtures. Lighting: neutral studio-like overhead lighting with balanced exposure. A humanoid household robot with matte pearl-white shell with graphite joints executes the full task in one continuous motion: pick one shirt from the laundry basket, load it into a front-load washer drum, close the washer door, press the start control, then pause and visually confirm washer activation. Preserve temporal coherence and object permanence with physically plausible hand-object contact, realistic cloth deformation, and no scene cuts, no teleporting, no extra limbs, and no object popping.",
+  "input_path": "/home/robot/exmp_image_rgb/humanoid_3.jpg"
+}

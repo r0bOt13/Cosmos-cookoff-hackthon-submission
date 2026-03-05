@@ -1,0 +1,22 @@
+{
+  "episode_id": "laundry_seed_04",
+  "split": "train",
+  "task_text": "Perform laundry task: pick_clothes, load_washer, start_washer.",
+  "real_robot_task": "collect_real_robot_imitation_trajectory",
+  "policy_role": "imitation",
+  "policy_weight": 1.0,
+  "quality_score": 5,
+  "value_target": 5.0,
+  "step_success": {
+    "pick_clothes": true,
+    "load_washer": true,
+    "start_washer": true
+  },
+  "all_steps_success": true,
+  "failure_tags": [],
+  "reason_summary": "The robot successfully picks up the clothing item, loads it into the washing machine, and prepares to start the washer.",
+  "video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/laundry_seed_04.mp4",
+  "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/laundry_seed_04.mp4",
+  "state_path": "placeholder/states/laundry_seed_04.npz",
+  "action_path": "placeholder/actions/laundry_seed_04.npz"
+}

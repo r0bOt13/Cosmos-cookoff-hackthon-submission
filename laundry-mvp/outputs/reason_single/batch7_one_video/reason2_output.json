@@ -1,0 +1,26 @@
+{
+  "quality_score": 5,
+  "keep": true,
+  "step_segments": {
+    "pick_clothes": {
+      "start_sec": 0.1,
+      "end_sec": 3.8,
+      "success": true,
+      "notes": "The robot successfully picks up a white cloth from the basket using its articulated arms, demonstrating proper grasp and handling."
+    },
+    "load_washer": {
+      "start_sec": 3.8,
+      "end_sec": 5.7,
+      "success": true,
+      "notes": "The robot places the cloth into the open washer drum, ensuring it is properly positioned inside the machine."
+    },
+    "start_washer": {
+      "start_sec": 4.2,
+      "end_sec": 5.7,
+      "success": true,
+      "notes": "The robot interacts with the washer controls, likely pressing a button or confirming the start of the wash cycle."
+    }
+  },
+  "failure_tags": [],
+  "summary": "The robot successfully completes all three steps: picking up clothes, loading the washer, and starting the wash cycle."
+}

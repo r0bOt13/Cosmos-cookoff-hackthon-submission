@@ -1,0 +1,14 @@
+{
+  "manifest_dir": "scripts/examples/laundry-mvp/outputs/manifests/batch7_one_video",
+  "policy_tasks_jsonl": "scripts/examples/laundry-mvp/outputs/policy_conversion/batch7_one_video_policy_tasks.jsonl",
+  "output_dir": "scripts/examples/laundry-mvp/outputs/policy_dataset/batch7_one_video",
+  "total_rows": 1,
+  "split_counts": {
+    "train": 0,
+    "val": 0,
+    "test": 1
+  },
+  "trajectory_ready": 0,
+  "trajectory_missing_or_placeholder": 1,
+  "strict_real_trajectories": false
+}

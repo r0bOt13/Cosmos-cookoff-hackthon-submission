@@ -1,0 +1,26 @@
+{
+  "notes": [
+    "Fill state_path and action_path with real local trajectory files for each episode_id.",
+    "Paths should point to local .npz files accessible from the training/export machine."
+  ],
+  "episodes": {
+    "laundry_seed_04": {
+      "state_path": "",
+      "action_path": "",
+      "split": "train",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/laundry_seed_04.mp4"
+    },
+    "laundry_seed_02": {
+      "state_path": "",
+      "action_path": "",
+      "split": "train",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/laundry_seed_02.mp4"
+    },
+    "laundry_seed_05": {
+      "state_path": "",
+      "action_path": "",
+      "split": "test",
+      "source_video_uri": "https://huggingface.co/datasets/r0bOt13/laundry-seed-videos/resolve/main/laundry_seed_05.mp4"
+    }
+  }
+}

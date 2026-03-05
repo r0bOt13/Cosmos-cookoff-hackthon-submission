@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LaundryEpisodeRecord",
+  "type": "object",
+  "required": ["episode_id", "video_uri", "state_path", "action_path", "sim_seed", "success_flag"],
+  "properties": {
+    "episode_id": {"type": "string"},
+    "video_uri": {"type": "string"},
+    "state_path": {"type": "string"},
+    "action_path": {"type": "string"},
+    "sim_seed": {"type": "integer"},
+    "success_flag": {"type": "boolean"}
+  },
+  "additionalProperties": true
+}
